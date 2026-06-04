@@ -12,7 +12,7 @@ pipeline {
         stage('Checkout Code') {
             steps {
                 git branch: 'main',
-                url: 'https://github.com/HarikaChelluboina/myapp-frontend.git'
+                url: 'https://github.com/HarikaChelluboina/terraform-s3-bucket-create-and-host-static-website-IaC-code-in-HCL--project.git'
             }
         }
 
